@@ -13,7 +13,12 @@ Lower your hand to stop
 KeyAction1 – 6Switch between the 6 visual modesSpaceCapture and download a screenshotFToggle fullscreenSensitivity sliderControl how reactive the particles are
 
 🎨 6 Visual Modes
-#ModeEffect1AURORAFlowing rainbow sine-wave trails2INKDark bleeding blobs with gravity3GLITCHRGB chromatic aberration + static bursts4FIRERising flame particles that cool to smoke5SHATTERGlass shard physics that bounce and crumble6CONSTELLATIONStar trails that connect into glowing networks
+#ModeEffect  1 AURORAFlowing rainbow sine-wave trails
+2 INKDark bleeding blobs with gravity
+3 GLITCHRGB chromatic aberration + static bursts
+4 FIRERising flame particles that cool to smoke
+5 SHATTERGlass shard physics that bounce and crumble
+6 CONSTELLATIONStar trails that connect into glowing networks
 
 ⚙️ Tech
 
