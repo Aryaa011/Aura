@@ -27,4 +27,5 @@ MediaPipe Hands — Google's ML hand landmark detection (21 points per hand)
 Canvas 2D — 60fps particle rendering with trail history
 Web Audio API — generative drone that reacts to motion intensity
 Google Fonts CDN — Bebas Neue + JetBrains Mono 
-live demo : https://innervisual.netlify.app
+live demo : 
+https://yourauraa.netlify.app/
